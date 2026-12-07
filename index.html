@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos de POA</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+     <header class="cabeçalho">
+        <h1 class="título">POA PRA TI</h1>
+        <nav class="menu">
+            <button onclick="alternarTema()">🌙 / ☀️</button>
+            <a href="index.html">Início</a>
+            <a href="https://www.google.com/maps/search/Estações+de+transporte+público/@-30.0422993,-51.1481287,15z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D">linhas</a>
+        </nav>
+    </header>
+
+    <main>
+    <div class="conteudo-principal">
+        
+        <!-- Coluna da Esquerda (Imagem e Texto) -->
+        <div class="coluna-esquerda">
+            <h1 class="titulo-destaque">
+                Este site é para você que busca saber mais sobre os eventos de Porto Alegre com bom preço e perto de você.
+            </h1>
+            <img src="img/gaso.jpg" alt="Usina do Gasômetro">
+        </div>
+
+        <!-- Coluna da Direita (Os dois cards empilhados) -->
+        <div class="coluna-direita">
+            <div class="vitrine-eventos">
+                <input type="text" id="inputBusca" placeholder="Pesquisar evento ou local..." onkeyup="filtrarEventos()">
+                <!-- Card 1 -->
+                <a href="evento1.html" class="card-evento">
+                    <img src="img/araujo.jpg" alt="Araújo Vianna">
+                    <div class="card-conteudo">
+                        <h3>Show no Araújo Vianna</h3>
+                        <p>Confira a programação especial.</p>
+                    </div>
+                </a>
+
+                <!-- Card 2 -->
+                <a href="evento2.html" class="card-evento">
+                    <img src="img/bourbon.jpg" alt="Bourbon Country">
+                    <div class="card-conteudo">
+                        <h3>Espetáculo no Bourbon Country</h3>
+                        <p>Grandes atrações artísticas.</p>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+<section class="banner-boas-vindas">
+    <span class="tag-destaque">Agenda Cultural • POA</span>
+    <h2>Descubra o melhor de Porto Alegre</h2>
+    <p>
+        Aqui você recebe atualizações sobre os melhores eventos da cidade — feito para você que gosta de sair com os amigos e aproveitar ao máximo cada momento.
+    </p>
+</section>
+</main>      
+</body>
+<footer>
+    <p>este site foi criado pelo Miguel Schott</p>
+</footer>
+</html>

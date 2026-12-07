@@ -1,0 +1,347 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    background-color: #FFFFFF;
+    color: #000000;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #3B83BD;
+    padding: 20px;
+    display: flex;
+    align-items: start;
+    border-bottom: 3px solid #ff4757; /* Linha neon vermelha/coral */
+    justify-content: space-between;
+    align-items: center;
+}
+header h1 {
+    color: #d30012;
+    margin-bottom: 15px;
+    font-size: 2.5rem;
+    text-shadow: 0 0 10px rgba(255, 71, 87, 0.3);
+}
+h3{
+    color: #DA251D;
+    font-size: 3.0rem;   
+}
+nav {
+    display: flex;
+    gap: 15px;
+}
+nav a {
+    color: #d30012;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+nav a:hover, nav a.active {
+    color: #fff;
+    background-color: #DA251D;
+    box-shadow: 0 0 12px #DA251D;
+}
+.link-externo a {
+    color: #ff4757;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+.link-externo a:hover {
+    color: #ff6b81;
+    text-decoration: underline;
+}
+
+.conteudo-principal {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+.coluna-esquerda {
+    flex: 1.6;
+}
+.coluna-esquerda img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+.titulo-destaque {
+    font-size: 24px;
+    color: #b22222; /* O tom vermelho que usaste */
+    border-left: 4px solid #b22222;
+    padding-left: 15px;
+    margin-top: 20px;
+    line-height: 1.4;
+}
+.coluna-direita {
+    flex: 1;
+    min-width: 300px;
+}
+.vitrine-eventos {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.card-evento {
+    display: flex;
+    flex-direction: row; /* Coloca a imagem à esquerda e o texto à direita, como uma faixa */
+    align-items: center;
+    background-color: #00923f; /* Fundo escuro igual ao da imagem */
+    border-right: 4px solid #ffdd00; /* A linha vertical colorida na direita (pode trocar a cor se quiser) */
+    border-radius: 8px;
+    padding: 15px;
+    gap: 18px;
+    text-decoration: none;
+    box-sizing: border-box;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+.card-evento:hover {
+    background-color: #222222; /* Fica levemente mais claro ao passar o mouse */
+    transform: translateX(-4px); /* Dá um leve destaque para a esquerda */
+}
+.card-evento img {
+    width: 110px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0; /* Impede que a imagem seja esmagada pelo texto */
+}
+.card-conteudo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.card-conteudo h3 {
+    color: #ffffff; /* Título em branco destacado (como "Shonen:" na sua imagem) */
+    font-size: 1.05rem;
+    margin: 0;
+}
+.card-conteudo p {
+    color: #d1d1d1; /* Descrição em cinza claro */
+    font-size: 0.9rem;
+    margin: 0;
+    line-height: 1.4;
+}
+.pagina-evento {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+    font-family: sans-serif;
+}
+.btn-voltar {
+    display: inline-block;
+    margin-bottom: 15px;
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+}
+.btn-voltar:hover {
+    color: #e63946;
+}
+.banner-local img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    display: block;
+}
+.banner-info {
+    margin-top: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #eee;
+}
+.banner-info h1 {
+    margin: 0 0 6px 0;
+    color: #161616;
+    font-size: 2rem;
+}
+.banner-info p {
+    margin: 0;
+    color: #555;
+    font-size: 1rem;
+}
+.subtitulo-secao {
+    margin: 25px 0 15px 0;
+    color: #161616;
+    font-size: 1.4rem;
+}
+.lista-shows {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+.item-show {
+    background-color: #161616;
+    border-right: 5px solid #ffb300; /* Combina com o estilo da página inicial */
+    border-radius: 10px;
+    padding: 20px;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.data-badge {
+    display: inline-block;
+    background-color: #ffb300;
+    color: #161616;
+    font-weight: bold;
+    font-size: 0.8rem;
+    padding: 4px 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+.item-show h3 {
+    margin: 0 0 8px 0;
+    font-size: 1.25rem;
+    color: #ffffff;
+}
+.item-show p {
+    margin: 0;
+    color: #d1d1d1;
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+.descricao-show {
+    margin-bottom: 16px;
+}
+.box-preco {
+    background-color: #222222;
+    border-left: 4px solid #ffb300;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-top: 12px;
+}
+.preco-principal {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #333333;
+}
+.preco-principal span {
+    font-size: 0.9rem;
+    color: #bbbbbb;
+}
+.preco-principal strong {
+    font-size: 1.4rem;
+    color: #ffb300; /* Destaque em amarelo dourado */
+    letter-spacing: 0.5px;
+}
+.detalhes-preco {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.detalhes-preco li {
+    font-size: 0.85rem;
+    color: #d1d1d1;
+    line-height: 1.4;
+}
+.detalhes-preco li strong {
+    color: #ffffff;
+}
+.grade-setores {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.setor-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: #1a1a1a;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+}
+.setor-item strong {
+    color: #ffb300; /* Nome do setor em amarelo */
+}
+.setor-item span {
+    color: #e0e0e0; /* Valores em cinza claro */
+}
+.banner-boas-vindas {
+    max-width: 750px;
+    margin: 40px auto; /* Centraliza na página com bom respiro */
+    padding: 36px 32px;
+    background-color: #00923f; /* Mesmo tom escuro dos teus cards */
+    border-left: 5px solid #ffb300; /* Detalhe dourado elegante */
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.tag-destaque {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #ffb300;
+    margin-bottom: 10px;
+}
+.banner-boas-vindas h2 {
+    margin: 0 0 12px 0;
+    font-size: 1.8rem;
+    color: #ffffff;
+}
+.banner-boas-vindas p {
+    margin: 0 0 24px 0;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: #d1d1d1;
+}
+body.modo-claro {
+    background-color: #f4f4f4;
+    color: #111;
+}
+body.modo-claro .card-evento, 
+body.modo-claro .banner-boas-vindas {
+    background-color: #ffffff;
+    color: #111;
+    border: 1px solid #ddd;
+}
+.btn-comprar {
+    display: block;
+    text-align: center;
+    background-color: #ffb300; /* Dourado */
+    color: #161616; /* Texto escuro para contraste */
+    font-weight: bold;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    margin-top: 14px;
+    font-size: 0.9rem;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+.btn-comprar:hover {
+    background-color: #ffd000;
+    transform: translateY(-2px); /* Efeito subtil ao passar o rato */
+}
+
+footer {
+    background-color: #161616;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: auto;
+}
